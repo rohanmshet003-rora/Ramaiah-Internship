@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 class="one" id="demo"></h2>
+    <div class="result"></div>
+    <div class="result"></div>
+    <div class="result"></div>
+    <h2 class="sample"></h2>
+    <script>
+        document.getElementById("demo").innerHTML = "Hello World";
+        let result = document.getElementsByClassName("result")
+        result[0].textContent = "Hello";
+        document.querySelector(".sample").textContent = "this is a query sample";
+        
+    </script>
+</body>
+</html>

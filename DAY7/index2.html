@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width:100px;
+            height:100px;
+            background-color: red;
+            text-align: center;
+            margin: 50px;
+            border-radius: 1180px;
+            border: 2px solid black;
+            animation: movebox 2s linear infinite alternate;
+        }
+        @keyframes movebox{
+            from{
+                transform: translateX(150px);
+            }
+            to{
+                transform: translateX(-150px);
+            }
+           
+        }
+        .ball{
+            background-color: rgb(15, 32, 1);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            animation: moveball 1s ease infinite ;
+            align-items: center;
+            text-align: center;
+        }
+        @keyframes moveball{
+           0%{
+                transform: translateY(0px);
+            }
+            50%{
+                transform: translateY(100px);
+            }
+            100%{
+                transform: translateY(0px);
+            }
+        }
+        .spinner{
+            background-color:yellow;
+            width: 60px;
+            height: 60px;
+            border: 5px solid rgb(236, 233, 233);
+            border-top: 5px solid rgb(12, 1, 1);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-top:120px;
+        }
+        @keyframes spin{
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+        h4{
+            animation: upside 1s ease infinite;
+        }
+        @keyframes upside{
+            from{
+                opacity: 0;
+                transform: translateX(0px);
+            }
+            to{
+                opacity: 1;
+                transform: translateX(30px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">hello</div>
+    <div class="ball"></div>
+    <div class="spinner"></div>
+    <h4>Hi, I am rohan</h4>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .active{
+            background-color: yellow;
+            font-size: 50px;
+            color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="demo">Hello World</h1>
+    <a href="https://www.google.com">google</a>
+    <img src="" alt="">
+    <script>
+    let result = document.querySelector("h1");
+    result.classList.remove("active");
+    let link = document.querySelector("a");
+    link.href = "https://www.youtube.com";
+    </script>
+</body>
+</html>

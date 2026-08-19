@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohan</title>
+    <meta name="description" content="Software development at Ramaiah Academy">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+
+
+    <meta property="og:title" content="Rohan's Website">
+    <meta property="og:description" content="Checkout my portfolio and projects">
+    <meta property="og:type" content="website">
+
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rohan's Website">
+    <meta name="twitter:description" content="Checkout my portfolio and projects">
+    <link rel="stylesheet" href="../images.jpeg" type="image/jpeg">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header + Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="logo">RR</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle">
+                🌞
+            </button>
+        </nav>
+    </header>
+    <!-- Main Content -->
+     <main>
+        <!-- Hero Section -->
+         <section class="hero-section" id="hero">
+            <h1 class="hero-title">Welcome to Rohan's website</h1>
+            <p class="tagline">Software Developer | Web Developer | Tech Enthusiast</p>
+            <div class="hero-button">
+                <a href="" class="btn">View My Work</a>
+                <a href="" class="btn">Contact Me</a>
+            </div>
+         </section>
+         <!-- About Section -->
+          <section class="about-section" id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <figure class="profile-picture">
+                    <img src="./WhatsApp Image 2026-08-06 at 10.21.22 PM.jpeg" alt="Profile Picture" width="200" height="200">
+                    <figcaption>Rohan-a passionate software developer</figcaption>
+                </figure>
+                <div class="about-text">
+                    <p>Hi, I'm Rohan, a passionate software developer and tech enthusiast.
+I enjoy building modern, responsive, and user-friendly websites.
+I'm constantly exploring web development, AI, and emerging technologies.
+I love turning creative ideas into practical digital solutions.
+I believe in learning through real-world projects and continuous improvement.
+My goal is to create technology that is useful, innovative, and impactful.</p>
+                </div>
+            </div>
+          </section>
+          <!-- Skills Section -->
+          <section class="skill-section" id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skills-item">HTML</div>
+                <div class="skills-item">CSS</div>
+                <div class="skills-item">Artificial Intelligence</div>
+                <div class="skills-item">Python</div>
+            </div>
+          </section>
+          <!-- Projects Section -->
+           <section id="projects">
+            
+            <h3 class="project-section">My Projects</h3>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <img src="./weather.jpeg" alt="weather image" width="200" height="200">
+                    <h3>Weather App</h3>
+                    <p>A simple weather application that provides real-time weather information for any location.</p>
+                    <div class="Projects-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">API Integration</span>
+                    </div>
+                    <a href="" class="btn">View Project</a>
+                    <a href="" class="btn">Github</a>
+                </article>
+                <article class="project-card">
+                    <img src="./AI startup idea validater.jpeg" alt="AI Robot" width="200" height="200">
+                    <h4>AI StartUp Idea Validator</h4>
+                    <p>A machine learning-based tool to validate startup ideas using natural language processing.</p>
+                    <div class="Projects-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">CSS</span>
+                    </div>
+                    <a href="" class="btn">View Project</a>
+                    <a href="" class="btn">Github</a>
+                </article>
+            </div>
+
+           </section>
+           <!-- Contact Section -->
+            <section class="contact-section" id="contact">
+                <h2>Contact Me</h2>
+                <form action="">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" required rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Submit</button>
+                </form>
+            </section>
+
+     </main>
+     <!-- Footer -->
+        <footer class="site-footer">
+            <p> &copy; <span class="footer-year"></span> Rohan built with HTML</p>
+            <nav id="footer">
+                <a href="https://github.com/rohanmshet003-rora" target="_blank">LinkedIn</a>
+                <a href="https://github.com/rohanmshet003-rora" target="_blank">Github</a>
+            </nav>
+        </footer>
+
+        <script src="./script.js"></script>
+</body>
+</html>

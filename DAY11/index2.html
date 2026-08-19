@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //map-it will transform each element from the array
+    let fruits = ["apple", "banana", "mango"];
+    let upper = fruits.map(fruit => fruit.toUpperCase());
+    console.log(upper);
+
+    //filter-it will keep the items that will match the condition
+    let checkfruits = fruits.filter(fruit=>fruit.includes("apple"));
+    console.log(checkfruits);
+
+    //find- it is going to give us the firsgt item that matches the condition
+    let found = fruits.find(fruit=> fruit === "apple");
+    console.log(found);
+
+    //some : does any item match?
+    let some = fruits.some(fruit=> fruit === "apple");
+    console.log(some);
+
+    //every-do all items satisfy the condition or not
+    let every = fruits.every(fruit=> fruit.length>3);
+    console.log(every);
+
+    
+    </script>
+</body>
+</html>

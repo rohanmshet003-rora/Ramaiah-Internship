@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <button id="mybtn">clicke me</button>
+    <h3 id="status">Light is OFF</h3>
+    <button id="swbtn">Turn ON</button> -->
+    <!-- <h3 id="status">Move your mouse</h3> -->
+     <form action="" id="loginform">
+        <input type="name" placeholder="enter your name">
+        <input type="password" placeholder="enter your password">
+        <button type="submit">login</button>
+     </form>
+    
+    <script>
+        // let btn = document.getElementById("mybtn");
+        // btn.addEventListener("click", function(){
+        //     alert("you clicked me ")
+        // });
+
+        // let swbtn = document.getElementById("swbtn");
+        // let status = document.getElementById("status");
+        // swbtn.addEventListener("click",function() {
+        //     status.textContent = "Light is ON";
+        //     swbtn.textContent = "Turn OFF";
+        // })
+        // let status = document.getElementById("status");
+        // status.addEventListener("mouseover", function() {
+        //     status.textContent = "Mouse is inside!";
+        // });
+        let form = document.getElementById("loginform");
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Form submitted!");
+        });
+
+    </script>
+</body>
+</html>
